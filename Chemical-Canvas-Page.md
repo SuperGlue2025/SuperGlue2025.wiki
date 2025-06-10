@@ -1,4 +1,4 @@
-The Annotation Page is where most of your work happens. Here, you can visualize, annotate, and analyze individual compounds. 
+The Chemical Canvas Page is where most of your work happens. Here, you can visualize, annotate, and analyze individual compounds. 
 
 ![Screenshot 2025-06-10 154710](https://github.com/user-attachments/assets/a48ce6f9-11e8-40ea-a92c-fd1866b184a4)
 
