@@ -8,7 +8,25 @@
 
 **Backend**
 
-  Functionalities
+[Molecule Upload](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Molecule-Upload)
 
-  * [Molecule Upload]
+[Annotation](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Annotation)
+
+[Highlight](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Highlight)
+
+[Substructure Matching](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Substructure-Matching)
+
+[Similarity Search](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Similarity-Search)
+
+[3D Molecular Visualization](https://github.com/SuperGlue2025/SuperGlue2025/wiki/3D-Molecular-Visualization)
+
+[Property Prediction](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Property-Predictions)
+
+[Data Storage](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Data-Storage)
+
+**Frontend**
+
+
+
+
  
