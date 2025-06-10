@@ -14,8 +14,7 @@
   8. All highlights associated with the compound will be displayed in a table. Select a highlight to view it on Ketcher. *Note: Text displayed in the table is the comment you added when saving the highlight. If you did not add a comment, it will display system-generated highlight_id with italic text.*
   9. *(Planned)* Edit or delete existing highlights.
 
-![annotations](https://github.com/user-attachments/assets/1755521a-f630-475c-987d-5e7f1c679519)
-
+https://github.com/user-attachments/assets/8458f584-208d-4d58-b889-889f8ed0018d
 
 # **How it Works**
 
