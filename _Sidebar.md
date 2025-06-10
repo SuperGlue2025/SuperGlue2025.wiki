@@ -24,9 +24,7 @@
 
 ### [Annotation Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Annotation-Page)
 
-[Highlights and Text Annotations](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Annotation)
-
-[Highlight](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Highlights-and-Text-Annotations)
+[Highlights and Text Annotations](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Highlights-and-Text-Annotations)
 
 [Substructure Matching](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Substructure-Matching)
 
