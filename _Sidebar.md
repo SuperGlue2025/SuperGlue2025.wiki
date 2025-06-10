@@ -38,7 +38,6 @@
 
 [Data Storage](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Data-Storage)
 
-# **Frontend**
 
 
 
