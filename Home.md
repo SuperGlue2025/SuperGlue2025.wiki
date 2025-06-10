@@ -1,4 +1,4 @@
-Welcome to the SuperGlue2025 wiki!
+## Welcome!
 
 ### **Background and Motivations**
 
