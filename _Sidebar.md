@@ -4,13 +4,17 @@
 
 [User Stories](https://github.com/SuperGlue2025/SuperGlue2025/wiki/User-Stories)
 
+[Use Cases](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Use-Cases)
+
+[Future Work](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Future-Work)
+
 # **Getting Started**
 
 [Demo](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Demo-Video)
 
 [Installation](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Installation)
 
-# **Backend**
+# **Functionalities**
 
 [Molecule Upload](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Molecule-Upload)
 
