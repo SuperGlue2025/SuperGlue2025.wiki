@@ -55,7 +55,7 @@ python app.py
 ```
 
 If everything is working properly, the terminal will display information similar to the following:
-![backend](docs/backend_result.png)
+![image](https://github.com/user-attachments/assets/841c0ac3-fead-4aeb-8577-3ea4136c5354)
 
 ### **3. Set Up Frontend**
 
@@ -87,4 +87,4 @@ npm run dev
 ```
 
 If everything is working properly, the terminal will display information similar to the following:
-![frontend](docs/frontend_result.png)
+![image](https://github.com/user-attachments/assets/b0849f70-5a7f-4e80-b4a3-14a9d2ca88a9)
