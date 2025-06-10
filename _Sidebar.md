@@ -2,4 +2,4 @@
 * [Demo]
 * [Installation]
 * [Functionalities]
-* * [Molecule Upload]
+ * [Molecule Upload]
