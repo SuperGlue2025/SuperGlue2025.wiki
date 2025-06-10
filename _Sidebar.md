@@ -20,8 +20,6 @@
 
 ### [Home Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Home-Page)
 
-[Molecule Upload](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Molecule-Upload)
-
 ### [Summary Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Summary-Page)
 
 ### [Annotation Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Annotation-Page)
