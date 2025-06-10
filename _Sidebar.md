@@ -10,19 +10,19 @@
 
 # **Getting Started**
 
-[Demo](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Demo-Video)
+### [Demo](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Demo-Video)
 
-[Installation](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Installation)
+### [Installation](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Installation)
 
 # **Functionalities**
 
-### **[Home Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Home-Page)**
+### [Home Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Home-Page)
 
 [Molecule Upload](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Molecule-Upload)
 
-### **[Summary Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Summary-Page)**
+### [Summary Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Summary-Page)
 
-### **[Annotation Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Annotation-Page)**
+### [Annotation Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Annotation-Page)
 
 [Text Annotations](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Annotation)
 
@@ -36,7 +36,7 @@
 
 [Property Prediction](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Property-Predictions)
 
-[Data Storage](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Data-Storage)
+### [Data Storage](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Data-Storage)
 
 
 
