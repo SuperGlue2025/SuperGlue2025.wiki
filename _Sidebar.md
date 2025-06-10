@@ -8,5 +8,5 @@
 **Backend**
 
 * [Functionalities]
-  *[Molecule Upload]
-  *
+  * [Molecule Upload]
+ 
