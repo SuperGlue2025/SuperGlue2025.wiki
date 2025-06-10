@@ -1,16 +1,16 @@
-**Overview**
+# **Overview**
 
 **[Home](https://github.com/SuperGlue2025/SuperGlue2025/wiki)**
 
 [User Stories](https://github.com/SuperGlue2025/SuperGlue2025/wiki/User-Stories)
 
-**Getting Started**
+# **Getting Started**
 
 [Demo](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Demo-Video)
 
 [Installation](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Installation)
 
-**Backend**
+# **Backend**
 
 [Molecule Upload](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Molecule-Upload)
 
