@@ -2,8 +2,8 @@
 
 **Getting Started**
 
-* [Demo]
-* [Installation]
+[Demo](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Demo-Video)
+[Installation]
 
 **Backend**
 
