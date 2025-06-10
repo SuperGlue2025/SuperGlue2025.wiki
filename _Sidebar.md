@@ -1,12 +1,12 @@
 # **Overview**
 
-[Home](https://github.com/SuperGlue2025/SuperGlue2025/wiki)
+### [Home](https://github.com/SuperGlue2025/SuperGlue2025/wiki)
 
-[User Stories](https://github.com/SuperGlue2025/SuperGlue2025/wiki/User-Stories)
+### [User Stories](https://github.com/SuperGlue2025/SuperGlue2025/wiki/User-Stories)
 
-[Use Cases](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Use-Cases)
+### [Use Cases](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Use-Cases)
 
-[Future Work](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Future-Work)
+### [Future Work](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Future-Work)
 
 # **Getting Started**
 
