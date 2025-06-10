@@ -1,1 +1,2 @@
-will upload video to youtube then post link here
+[!(https://img.youtube.com/vi/EFfQlqoEm28/0.jpg)](https://www.youtube.com/watch?v=EFfQlqoEm28)
+(https://youtu.be/EFfQlqoEm28)
