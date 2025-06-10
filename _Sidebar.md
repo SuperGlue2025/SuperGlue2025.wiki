@@ -22,7 +22,7 @@
 
 ### [Summary Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Summary-Page)
 
-### [Annotation Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Annotation-Page)
+### [Chemical Canvas Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Chemical-Canvas-Page)
 
 [Highlights and Text Annotations](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Highlights-and-Text-Annotations)
 
