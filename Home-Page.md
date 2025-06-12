@@ -1,4 +1,4 @@
-The Homepage is your starting point. Here, you can upload a dataset or select a recent one.
+The Homepage is your starting point. You must first sign up/login with an email and password and complete the captcha. Then, you can upload a dataset or select a recent one. When you sign up once, each time you login, you can view previously loaded datasets.
 ![Screenshot 2025-03-15 192827](https://github.com/user-attachments/assets/a00a4527-c4de-41ba-9eee-485a1cfa9a96)
 
 ## **Uploading Molecular Data**
