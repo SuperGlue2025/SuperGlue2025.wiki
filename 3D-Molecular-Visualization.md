@@ -29,7 +29,10 @@ https://github.com/user-attachments/assets/70c52714-0b9d-47b3-893f-fd096560d004
 
 # **How it Works**
 
-
+- Utilizes 3Dmol.js
+1. Molecule SMILES string is converted to MOL file
+   1. OR SDF file of molecule is uploaded
+2. 3Dmol.js reads MOL or SDF file and returns an interactive 3D model
 
 
 
