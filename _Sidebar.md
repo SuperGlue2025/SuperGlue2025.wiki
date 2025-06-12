@@ -8,6 +8,8 @@
 
 ### [Future Work](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Future-Work)
 
+### [Sources](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Sources)
+
 # **Getting Started**
 
 ### [Demo](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Demo-Video)
