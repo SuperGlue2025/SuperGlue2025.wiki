@@ -19,4 +19,9 @@
 https://github.com/user-attachments/assets/e07959f1-d8dd-4917-97cf-7fc477c9df16
 
 # **How it Works**
+- Utilizes ADMET-ai, an open-source machine learning ADMET prediction platform
+  - ADMET-ai is trained on ADMET datasets from the Therapeutics Data Commons
+- The `admet_model.predict()` function requires only a molecule's SMILES string and returns 49 properties and the properties' respective DrugBank percentiles
 
+### Resource
+https://github.com/swansonk14/admet_ai
