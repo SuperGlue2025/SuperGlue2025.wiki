@@ -18,8 +18,6 @@ https://github.com/user-attachments/assets/c2bbe5fc-dbf2-4ed1-beb3-d75d030af688
 
 # **How it Works**
 
-### Highlight Capture
-
 - Atom and bond selections are captured using Ketcher's API:
   - `ketcherInstance.editor.selection()` to get atom and bond orders
   - `ketcher.editor.highlights.create({atoms, bonds, color})` for highlights
@@ -29,16 +27,11 @@ https://github.com/user-attachments/assets/c2bbe5fc-dbf2-4ed1-beb3-d75d030af688
   - molecule_id (i.e. cmpd_id)
   - smiles 
   - highlighted_atoms (based on canonical ordering from `ketcherInstance.editor.selection()`)
-  - highlighted_bonds (
-  - highlight_smiles
-  - highlight_smarts
-  - annotation_text
+  - highlighted_bonds (same as highlighted_atoms)
+  - highlight_smiles (from atoms and bonds ordering matched up with original smiles string)
+  - highlight_smarts (converted from smiles)
+  - annotation_text 
   - timestamp
-
-### Atom Indicies
-
-- 
-
-### Annotation Structure
-
-- 
+- Text-based annotations also saved into the table
+  - Super-Glue supports storing multiple annotations per molecule, enabled by a separate table per annotation in the database
+- Can select saved annotations to reconstruct the highlights in Ketcher and/or use the highlighted_smiles or highlighted_smarts patterns to find other molecules in your uploaded dataset with the same substructure (see [Substructure Matching](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Substructure-Matching))
