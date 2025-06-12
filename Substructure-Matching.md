@@ -18,5 +18,4 @@ https://github.com/user-attachments/assets/d074afcd-b865-4c61-9743-281d876cf400
 
 ### Resource
 
-https://www.rdkit.org/docs/source/rdkit.Chem.rdchem.html 
-
+https://www.rdkit.org/docs/source/rdkit.Chem.rdchem.html#rdkit.Chem.rdchem.Mol.HasSubstructMatch
