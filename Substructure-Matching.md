@@ -9,3 +9,8 @@ https://github.com/user-attachments/assets/d074afcd-b865-4c61-9743-281d876cf400
 
 # **How it Works**
 
+- Utilizes RDKit's `HasSubstructMatch` function
+  1. SMILES or SMARTS string from the [Highlights and Text Annotations](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Highlights-and-Text-Annotations) data table and converts to MOL file
+  2. Converts all SMILES strings into MOL files from user-uploaded dataset
+  3. `HasSubstructMatch` function is applied - it uses the substructure MOL file and parses through the query molecules' MOL files and returns `True` if the substructure is found and `False` if it isn't
+  4. The molecules that return `True` will be presented in a list for the user to view
