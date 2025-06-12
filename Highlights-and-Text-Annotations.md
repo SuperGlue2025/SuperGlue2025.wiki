@@ -18,3 +18,27 @@ https://github.com/user-attachments/assets/c2bbe5fc-dbf2-4ed1-beb3-d75d030af688
 
 # **How it Works**
 
+### Highlight Capture
+
+- Atom and bond selections are captured using Ketcher's API:
+  - `ketcherInstance.editor.selection()` to get atom and bond orders
+  - `ketcher.editor.highlights.create({atoms, bonds, color})` for highlights
+- The selections are saved to a table in the backend database with the following column titles:
+  - id
+  - dataset_id
+  - molecule_id (i.e. cmpd_id)
+  - smiles 
+  - highlighted_atoms (based on canonical ordering from `ketcherInstance.editor.selection()`)
+  - highlighted_bonds (
+  - highlight_smiles
+  - highlight_smarts
+  - annotation_text
+  - timestamp
+
+### Atom Indicies
+
+- 
+
+### Annotation Structure
+
+- 
