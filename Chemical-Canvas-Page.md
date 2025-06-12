@@ -3,8 +3,9 @@ The Chemical Canvas Page is where most of your work happens. Here, you can visua
 
 You can select tools from the left sidebar to perform various tasks.
 
-![image](https://github.com/user-attachments/assets/b77a0403-a5e8-4222-967f-a4c364369a2b)
+<img src="https://github.com/user-attachments/assets/b77a0403-a5e8-4222-967f-a4c364369a2b" width="20%">
+
 
 The table to the right shows you all of the information pertaining to your selected compound from your uploaded CSV file.
 
-![image](https://github.com/user-attachments/assets/a797b8c1-1ec0-46a8-9127-1ae2c9adfa80)
+<img src="https://github.com/user-attachments/assets/a797b8c1-1ec0-46a8-9127-1ae2c9adfa80" width="25%">
