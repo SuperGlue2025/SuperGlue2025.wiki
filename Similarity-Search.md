@@ -19,3 +19,9 @@ https://github.com/user-attachments/assets/8c5e9c95-9082-4bf8-b0e2-86ecb9413b5e
 2. MOL files used to generate molecular fingerprints
 3. RDKit function, `DataStructs.<Similaritymetric>Similarity` applied, calculating the similarity between the selected molecule and all other molecules in the dataset
 4. A table is returned with all molecules in the dataset in order of most to least similar
+
+### Resource
+
+**Resource**
+
+https://www.rdkit.org/docs/GettingStartedInPython.html#fingerprinting-and-molecular-similarity
