@@ -1,3 +1,5 @@
+# EDIT THIS IF ANYTHING CHANGES!!!
+
 This is a step-by-step guide to installing and running Super-Glue locally.
 
 ### **1. Clone the Repository**
