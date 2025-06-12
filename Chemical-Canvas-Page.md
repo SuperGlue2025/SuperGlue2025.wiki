@@ -1,11 +1,10 @@
-The Chemical Canvas Page is where most of your work happens. Here, you can visualize, annotate, and analyze individual compounds. 
-
-![Screenshot 2025-06-10 154710](https://github.com/user-attachments/assets/a48ce6f9-11e8-40ea-a92c-fd1866b184a4)
+The Chemical Canvas Page is where most of your work happens. Here, you can visualize, annotate, and analyze individual compounds. You are automatically taken to the **Annotate/Highlight** page, discussed in more detail in [Highlights and Text Annotations] (https://github.com/SuperGlue2025/SuperGlue2025/wiki/Highlights-and-Text-Annotations).
+![image](https://github.com/user-attachments/assets/0ec35987-8324-44ca-a2cc-9ee6481b0e49)
 
 You can select tools from the left sidebar to perform various tasks.
 
-![image](https://github.com/user-attachments/assets/1c4af500-394a-400b-9f05-935e4d2df8bd)
+![image](https://github.com/user-attachments/assets/b77a0403-a5e8-4222-967f-a4c364369a2b)
 
 The table to the right shows you all of the information pertaining to your selected compound from your uploaded CSV file.
 
-![image](https://github.com/user-attachments/assets/d5ab41d5-567a-4969-a751-80ff437cb6f0)
+![image](https://github.com/user-attachments/assets/a797b8c1-1ec0-46a8-9127-1ae2c9adfa80)
