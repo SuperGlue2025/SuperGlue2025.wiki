@@ -22,6 +22,4 @@ https://github.com/user-attachments/assets/8c5e9c95-9082-4bf8-b0e2-86ecb9413b5e
 
 ### Resource
 
-**Resource**
-
 https://www.rdkit.org/docs/GettingStartedInPython.html#fingerprinting-and-molecular-similarity
