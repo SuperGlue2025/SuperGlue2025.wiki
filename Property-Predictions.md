@@ -14,7 +14,6 @@
 3. Click the **Calculate Properties** button in the **Calculated Properties** box in the bottom right.
    - This takes you to the **Predict ADMET Properties** page, where you can look through the predicted properties for the selected molecule that are separated into tables by property type
 4. Click on the eye icon next to a property value to view the density distribution plot 
-   - *Note: Currently can only compare selected molecule to the DrugBank and are still working on getting both the DrugBank and the user-uploaded dataset on one density plot* 
 
 https://github.com/user-attachments/assets/e07959f1-d8dd-4917-97cf-7fc477c9df16
 
