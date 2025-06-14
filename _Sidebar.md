@@ -18,7 +18,7 @@
 
 ### [Troubleshooting](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Troubleshooting)
 
-# **Functionalities + Guide**
+# **Functionalities + Guides**
 
 ### [Home Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Home-Page)
 
