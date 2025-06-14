@@ -1,4 +1,4 @@
-Here is a list of different user stories we came up with, imagining how people will use our project, to gain a better understanding of the functionalities we need.
+Here is a list of different user stories we came up with, imagining how people will use our project, to gain a better understanding of the functionalities we need. This includes some functionalities we have not yet implemented and some that are outside the scope of this project.
 
 ### Graduate Student in Chemistry
 🟡 **○ Dave** is a second-year graduate student in the Beck Research Lab with a focus on computational drug discovery.  
