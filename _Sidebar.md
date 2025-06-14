@@ -18,7 +18,7 @@
 
 ### [Troubleshooting](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Troubleshooting)
 
-# **Functionalities**
+# **Functionalities + Guide**
 
 ### [Home Page](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Home-Page)
 
@@ -35,8 +35,6 @@
 [3D Molecular Visualization](https://github.com/SuperGlue2025/SuperGlue2025/wiki/3D-Molecular-Visualization)
 
 [Property Prediction](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Property-Predictions)
-
-### [Data Storage](https://github.com/SuperGlue2025/SuperGlue2025/wiki/Data-Storage)
 
 
 
